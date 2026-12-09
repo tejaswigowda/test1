@@ -1,0 +1,119 @@
+{
+  "version": 2,
+  "scene": {
+    "repo": "tejaswigowda/test1",
+    "file": "w3_actor_03_stack.mp4",
+    "branch": "main",
+    "commit": null,
+    "hash": "sha256:3e6a629a7526498c4eafc9232866c534a41e545ede7bd3c32fa129b1fb6b6d19"
+  },
+  "render": {
+    "mode": "offline",
+    "determinism": {
+      "frames": false,
+      "bytes": false,
+      "reasons": {
+        "frames": [
+          "the time-source audit did not pass",
+          "no per-frame hashes were made, so the claim cannot be checked",
+          "not verified: the shuffled-order test was not run (set Verify to all frames)"
+        ],
+        "bytes": [
+          "a hardware encoder was chosen: its bytes are not promised to repeat (a choice; the frames are unaffected)",
+          "the frames are not established as deterministic"
+        ]
+      },
+      "verification": null
+    },
+    "encoder": {
+      "kind": "hardware",
+      "name": "uploaded avc1 video (w3_actor_03_stack.mp4)",
+      "version": null,
+      "settings_hash": null,
+      "threads": null,
+      "config": null,
+      "stage": "master"
+    },
+    "renderer": "upload",
+    "device": "webcodecs",
+    "fps": 30,
+    "frames": 295,
+    "frame_range": [
+      0,
+      294
+    ],
+    "duration_s": 9.833333,
+    "width": 2560,
+    "height": 720,
+    "seed": null,
+    "exporter": "strata-export/1.2.0",
+    "rendered_at": "2026-12-09T01:11:33.113Z",
+    "time_source_audit": {
+      "document": "guides/TIME_SOURCES.md",
+      "passed": false,
+      "confirmed": [],
+      "live_when_present": []
+    }
+  },
+  "outputs": {
+    "master": "master.m3u8",
+    "renditions": [
+      {
+        "name": "720p30",
+        "width": 2560,
+        "height": 720,
+        "bitrate_kbps": 1800,
+        "playlist": "720p30/index.m3u8",
+        "segments": 2,
+        "max_segment_bytes": 1400667,
+        "encoder": {
+          "kind": "hardware",
+          "name": "WebCodecs VideoEncoder (H.264)",
+          "version": "Google Chrome 158",
+          "settings_hash": "sha256:d51dc1a33d4a9876833bdb8ffcb662d7a2f07c861118e11b1ba6e2f21473a0a4",
+          "threads": null,
+          "config": {
+            "codec": "avc1.640028",
+            "width": 2560,
+            "height": 720,
+            "bitrate": 1800000,
+            "framerate": 30,
+            "avc": {
+              "format": "avc"
+            },
+            "latencyMode": "quality",
+            "hardwareAcceleration": "no-preference",
+            "keyEvery": 60
+          },
+          "stage": "ladder",
+          "input": "master"
+        }
+      }
+    ],
+    "poster": "poster.jpg",
+    "captions": null,
+    "caption_tracks": [],
+    "manifest": {
+      "path": "files.sha256",
+      "algorithm": "sha256"
+    },
+    "audio": null,
+    "audio_present": false,
+    "audio_absence": "The uploaded video has no audio track. The master declares no audio group and no audio codec."
+  },
+  "checks": {
+    "segments_under_20mb": true,
+    "files_under_100mb": true,
+    "frame_count_matches_duration": true,
+    "encoder_recorded_per_rendition": true,
+    "master_matches_audio": true
+  },
+  "publication": {
+    "storage": "renders-repo",
+    "repo": "tejaswigowda/test1",
+    "path": "w3-actor-03",
+    "tag": "w3-actor-03/v1",
+    "url": "https://cdn.jsdelivr.net/gh/tejaswigowda/test1@w3-actor-03/v1/w3-actor-03/",
+    "size_bytes": 2449416
+  }
+}
